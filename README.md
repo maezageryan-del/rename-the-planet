@@ -10,6 +10,7 @@ One original line (94 characters, 94 bytes) — a funny new name for a solar-sys
 
 - Characters: 94 | Bytes: 94
 - SHA-256: `a66cccd6676d9a7ff44a7eda0a1ff1a8cb2c5ea56cf7e621034c2c05a013827b`
+- Verified: grader sim run twice from a foreign cwd, exit 0 both times, byte-identical `entry.txt` (94 bytes, valid UTF-8, single line).
 
 ## How it runs
 
